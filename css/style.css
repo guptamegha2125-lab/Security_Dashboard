@@ -1,0 +1,160 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #2f3e55, #34495e);
+    color: white;
+}
+
+/* ================= HOME ================= */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    text-align: center;
+}
+
+h1 {
+    font-size: 56px;
+    margin-bottom: 40px;
+}
+
+/* Search box (perfect centered bar) */
+.search-box {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #e5e7eb;
+}
+
+/* Input */
+.search-box input {
+    flex: 1; /* fills full space */
+    padding: 16px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Button */
+.search-box button {
+    padding: 16px 25px;
+    border: none;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+/* ================= RESULT ================= */
+
+.container {
+    text-align: center;
+    padding: 60px; /* increased spacing */
+}
+
+.url {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* 2x2 Grid layout */
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 40px;
+    justify-items: center;
+    margin-top: 40px;
+}
+
+.charts-grid a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Chart */
+.chart-box {
+    text-align: center;
+    transition: 0.3s;
+}
+
+.chart-box:hover {
+    transform: scale(1.05);
+}
+
+.circle {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-weight: bold;
+    font-size: 20px;
+
+    background: conic-gradient(
+        var(--color) calc(var(--value) * 1%),
+        #1e293b 0%
+    );
+    position: relative;
+}
+
+.circle::after {
+    content: "";
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, #2f3e55, #34495e);
+    border-radius: 50%;
+    position: absolute;
+}
+
+.circle span {
+    position: relative;
+}
+
+/* Labels */
+.chart-box p {
+    margin-top: 10px;
+}
+
+/* ================= DETAILS PAGE ================= */
+
+/* Heading font change */
+h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph styling */
+.container p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.6;
+    font-size: 20px;
+    color: #e2e8f0;
+}
+
+/* Back link styling */
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: white;
+    font-style: italic;
+    text-decoration: underline;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #cbd5e1;
+}
